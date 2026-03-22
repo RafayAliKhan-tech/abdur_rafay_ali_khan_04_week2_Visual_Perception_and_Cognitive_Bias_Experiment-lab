@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Visual Perception & Cognitive Bias Experiment</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<div class="container">
+    <h1>Visual Perception & Cognitive Bias Experiment</h1>
+    
+    <div id="instructions">
+        <p>Welcome! You will be presented with visual tasks to test your perception and cognitive biases.</p>
+        <button id="startBtn">Start Experiment</button>
+    </div>
+
+    <div id="experiment" class="hidden">
+        <div id="taskArea"></div>
+        <div id="options"></div>
+        <button id="nextBtn" class="hidden">Next</button>
+    </div>
+
+    <div id="results" class="hidden">
+        <h2>Results</h2>
+        <p id="score"></p>
+        <canvas id="reactionChart" width="500" height="300"></canvas>
+        <button id="exportBtn">Export Data as CSV</button>
+        <button id="restartBtn">Restart Experiment</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
